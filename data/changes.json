@@ -1,38 +1,218 @@
 {
-  "run_at": "2026-11-23T19:28:42.691Z",
+  "run_at": "2026-11-30T20:30:30.276Z",
   "model": "none (mechanical quote re-check)",
   "changes": [],
   "pending": [
     {
-      "agent": "claude-code",
+      "agent": "cursor-cli",
+      "capability": "mcp_client",
+      "evidence_url": "https://cursor.com/docs/cli/mcp",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "mcp_server",
+      "evidence_url": "https://cursor.com/docs/cli/mcp",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "skills",
+      "evidence_url": "https://cursor.com/docs/skills",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "project_instructions",
+      "evidence_url": "https://cursor.com/docs/cli/using",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "agents_md",
+      "evidence_url": "https://cursor.com/docs/cli/using",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "permission_modes",
+      "evidence_url": "https://cursor.com/docs/cli/reference/configuration",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "sandbox",
+      "evidence_url": "https://cursor.com/docs/agent/security/run-modes",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "checkpoints",
+      "evidence_url": "https://cursor.com/docs/cli/changelog",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "plan_mode",
+      "evidence_url": "https://cursor.com/docs/cli/using",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "full_auto",
+      "evidence_url": "https://cursor.com/docs/cli/reference/parameters",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "session_resume",
+      "evidence_url": "https://cursor.com/docs/cli/using",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "headless",
+      "evidence_url": "https://cursor.com/docs/cli/headless",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "background_tasks",
+      "evidence_url": "https://cursor.com/docs/cli/changelog",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "parallel_agents",
+      "evidence_url": "https://cursor.com/docs/cli/using",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "model_selection",
+      "evidence_url": "https://cursor.com/docs/cli/reference/configuration",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "byok_providers",
+      "evidence_url": "https://cursor.com/help/models-and-usage/api-keys",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "thinking_control",
+      "evidence_url": "https://cursor.com/docs/cli/changelog",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "cost_display",
+      "evidence_url": "https://cursor.com/docs/cli/changelog",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "image_input",
+      "evidence_url": "https://cursor.com/docs/cli/headless",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "web_search",
+      "evidence_url": "https://cursor.com/docs/cli/changelog",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
       "capability": "web_fetch",
-      "evidence_url": "https://code.claude.com/docs/en/tools-reference.md",
-      "since": "2026-11-23"
+      "evidence_url": "https://cursor.com/docs/cli/reference/permissions",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "ide_integration",
+      "evidence_url": "https://cursor.com/docs/integrations/jetbrains",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "git_pr_workflow",
+      "evidence_url": "https://cursor.com/docs/cli/reference/configuration",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "windows_native",
+      "evidence_url": "https://cursor.com/docs/cli/installation",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "open_source",
+      "evidence_url": "https://cursor.com/docs/cli/overview",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "free_tier",
+      "evidence_url": "https://cursor.com/help/account-and-billing/pricing",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "opencode",
+      "capability": "session_resume",
+      "evidence_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/tui.mdx",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "opencode",
+      "capability": "cost_display",
+      "evidence_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/acp.mdx",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "qwen-code",
+      "capability": "byok_providers",
+      "evidence_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/docs/users/configuration/auth.md",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "auggie",
+      "capability": "mcp_server",
+      "evidence_url": "https://docs.augmentcode.com/cli/whats-new.md",
+      "since": "2026-11-30"
     },
     {
       "agent": "factory-droid",
-      "capability": "web_fetch",
-      "evidence_url": "https://docs.factory.ai/harness/hooks.md",
-      "since": "2026-11-23"
+      "capability": "free_tier",
+      "evidence_url": "https://docs.factory.ai/pricing/individuals.md",
+      "since": "2026-11-30"
     },
     {
       "agent": "kiro-cli",
-      "capability": "auto_memory",
-      "evidence_url": "https://kiro.dev/docs/memory.md",
-      "since": "2026-11-23"
+      "capability": "headless",
+      "evidence_url": "https://kiro.dev/docs/cli/headless.md",
+      "since": "2026-11-30"
     },
     {
-      "agent": "warp-agent-cli",
-      "capability": "free_tier",
-      "evidence_url": "https://docs.warp.dev/support-and-community/plans-and-billing/plans-pricing-refunds.md",
-      "since": "2026-11-23"
+      "agent": "junie-cli",
+      "capability": "hooks",
+      "evidence_url": "https://junie.jetbrains.com/docs/junie-cli-hooks.html",
+      "since": "2026-11-30"
+    },
+    {
+      "agent": "mistral-vibe",
+      "capability": "hooks",
+      "evidence_url": "https://docs.mistral.ai/vibe/code/cli/configuration",
+      "since": "2026-11-30"
     }
   ],
   "stats": {
     "agents_checked": 22,
     "agents_failed": [],
     "cells_total": 704,
-    "cells_verified": 681,
-    "cells_unknown": 23
+    "cells_verified": 677,
+    "cells_unknown": 27
   }
 }
