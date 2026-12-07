@@ -1,7 +1,350 @@
 {
   "run_at": "2026-12-07T21:00:03.858Z",
   "model": "none (mechanical quote re-check)",
-  "changes": [],
+  "changes": [
+    {
+      "agent": "claude-code",
+      "capability": "web_fetch",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-23; was yes): \"WebFetch takes a URL and a prompt describing what to extract. It fetches the page and converts the response to Markdown when the server returns HTML. For most fetches, it then runs the prompt against the content in a separate model call, and Claude receives the result of that call rather than the raw page.\" at https://code.claude.com/docs/en/tools-reference.md | Built-in WebFetch tool; result is usually a model extraction, not the raw page; reads up to 100,000 characters per call, 15-minute cache. Domain rules such as WebFetch(domain:example.com); prompts in default and acceptEdits modes except for preapproved documentation domains. Can be turned off with CLAUDE_CODE_DISABLE_WEB_FETCH; Team/Enterprise availability follows org policy."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "mcp_client",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"The Cursor CLI supports Model Context Protocol (MCP) servers, allowing you to connect external tools and data sources to agent.\" at https://cursor.com/docs/cli/mcp | Configured via .cursor/mcp.json or ~/.cursor/mcp.json (same config as the editor); managed with `agent mcp list|list-tools|login|enable|disable`, `/mcp` slash command and `--approve-mcps`. The list shows transport method (stdio, HTTP, SSE), so multiple transports are supported."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "mcp_server",
+      "from": "no",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was no): \"Use MCP when you want Cursor to call external tools and services. Use ACP when you want to build a custom client that talks to Cursor CLI itself over protocol messages.\" at https://cursor.com/docs/cli/mcp | No documented way to expose the CLI as an MCP server. The CLI can be driven by other clients only via `agent acp` (Agent Client Protocol over stdio/JSON-RPC), which is a different protocol from MCP."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "skills",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"When Cursor starts, it automatically discovers skills from skill directories and makes them available to Agent.\" at https://cursor.com/docs/skills | Implements the open Agent Skills standard: SKILL.md folders loaded from .agents/skills/, .cursor/skills/, ~/.agents/skills/, ~/.cursor/skills/ (plus .claude/skills and .codex/skills for compatibility). The CLI changelog states skills load in interactive, headless and editor-integration modes, with /skill-name invocation."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "project_instructions",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"The CLI agent supports the same rules system as the editor. You can create rules in the .cursor/rules directory to provide context and guidance to the agent.\" at https://cursor.com/docs/cli/using | Automatically loads .cursor/rules/*.mdc project rules, and also reads AGENTS.md and CLAUDE.md at the project root (applied as rules alongside .cursor/rules). Nested AGENTS.md files in subdirectories are also supported."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "agents_md",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"The CLI also reads AGENTS.md and CLAUDE.md at the project root\" at https://cursor.com/docs/cli/using | AGENTS.md at the project root is loaded automatically by the CLI; the Rules doc adds that Cursor supports AGENTS.md in the project root and subdirectories (nested files combined with parent instructions)."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "permission_modes",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Approval mode: allowlist, auto-review, or unrestricted\" at https://cursor.com/docs/cli/reference/configuration | Three named run modes: Allowlist (only allowlisted Shell/Read/Write/WebFetch/Mcp permissions run without prompting), Auto-review (classifier reviews non-allowlisted calls; `--auto-review` / `/auto-review`) and Run Everything / unrestricted (`/run-everything`, `--force`). Set via approvalMode in cli-config.json or /config."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "sandbox",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Cursor uses Seatbelt through sandbox-exec. A generated sandbox profile limits file access, network access, and other process behavior for the full subprocess tree.\" at https://cursor.com/docs/agent/security/run-modes | OS-level sandbox for shell commands: Seatbelt on macOS, Landlock with Bubblewrap fallback on Linux, with network blocked by default and configurable via sandbox.json. In the CLI it is controlled with `--sandbox enabled|disabled`, `/sandbox`, and `agent sandbox enable|disable|run`. Windows sandboxing is not described on the platform page."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "checkpoints",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"An interactive timeline restores files and conversation state to any earlier turn, with per-turn file diffs, conversation-only restore, and /undo//restore aliases (enable in /config).\" at https://cursor.com/docs/cli/changelog | `/rewind` (aliases /undo, /restore) rewinds both files and conversation to an earlier turn without relying on git commits; a later changelog entry states /rewind is on by default and the configuration reference exposes a `rewind` boolean."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "plan_mode",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Use Plan mode to design your approach before coding. The agent asks clarifying questions to refine your plan.\" at https://cursor.com/docs/cli/using | Named Plan mode via Shift+Tab, `/plan`, `--plan` or `--mode=plan` (the ACP reference describes it as 'planning, read-only behavior'); there is also a separate read-only Ask mode (`/ask`, `--mode=ask`) for exploration without changes."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "full_auto",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Force allow commands unless explicitly denied\" at https://cursor.com/docs/cli/reference/parameters | `-f, --force` (alias `--yolo`) auto-approves commands unless denied by permissions; interactively `/run-everything` toggles the Run Everything mode where every tool call runs automatically, and `--approve-mcps` / `--trust` remove the remaining prompts."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "session_resume",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Continue from an existing thread with --resume [thread id] to load prior context.\" at https://cursor.com/docs/cli/using | `--resume <chatId>` resumes a specific chat, `--continue` / `agent resume` / `/resume` resume the most recent one, and `agent ls` opens a picker of previous chats."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "headless",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Use print mode (-p, --print) for non-interactive scripting and automation.\" at https://cursor.com/docs/cli/headless | `agent -p \"prompt\"` runs non-interactively with `--output-format text|json|stream-json`, API-key auth via CURSOR_API_KEY, and a documented GitHub Actions setup; combine with `--force` to apply file changes in scripts."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "background_tasks",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Background tasks. Double Ctrl+B sends a running shell to the background, headless runs wait for background work to finish (emitting events for stream-json consumers), and completion notifications render cleanly.\" at https://cursor.com/docs/cli/changelog | Running shell commands can be backgrounded (double Ctrl+B) and viewed in a jobs list with kill controls; subagents can also run in background mode and notify on completion."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "parallel_agents",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Pass -w or --worktree [name] to run the agent in a new Git worktree instead of editing your current checkout directly.\" at https://cursor.com/docs/cli/using | Built-in git worktree integration (`--worktree`, `--worktree-base`, setup via .cursor/worktrees.json) lets several agents work on the same repo without conflicts; the CLI also runs parallel subagents locally and can hand tasks off to Cloud Agents with `&`."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "model_selection",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"You can select a model for the CLI using the /model slash command.\" at https://cursor.com/docs/cli/reference/configuration | Choose among many models (OpenAI, Anthropic, Google, xAI, Cursor Composer, Auto) via `/model`, `--model <model>`, `--list-models` / `agent models`, and model-family shortcuts such as /opus."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "byok_providers",
+      "from": "partial",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was partial): \"You can add your own API keys so Cursor uses your preferred AI models. Your provider (OpenAI, Anthropic, Google, and others) bills you directly for the model cost of those requests.\" at https://cursor.com/help/models-and-usage/api-keys | Own keys for OpenAI, Anthropic, Google, Azure OpenAI and AWS Bedrock are configured in the editor settings and apply to the account; the only CLI-specific path is agent bedrock. Requests are still routed through Cursor servers and no custom or OpenAI-compatible endpoint is documented, so partial."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "thinking_control",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Changing Fast, reasoning effort, or context in /model preserves your other compatible choices and keeps Max Mode in sync.\" at https://cursor.com/docs/cli/changelog | Reasoning effort (and Fast/context options) are adjustable per model in the `/model` picker; effort variants can also be passed as model slugs to `--model` in headless mode, and subagents accept `model: name[effort=high]`. `/show-thinking` toggles display of thinking blocks. Effort levels are fixed on the Start plan."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "cost_display",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"/usage now shows your account's included-usage meters with Auto and API breakdowns, on-demand spend against your limit, plan name, and billing-cycle reset date.\" at https://cursor.com/docs/cli/changelog | `/usage` shows plan usage and spend; the working status area shows live token counts, `/context` visualizes context consumption, a custom statusLine can render token usage, and stream-json output includes per-turn token totals."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "image_input",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"To send images, media files, or other binary data to the agent, include file paths in your prompts. The agent can read any files through tool calling, including images, videos, and other formats.\" at https://cursor.com/docs/cli/headless | Images by file path in prompts (headless doc), plus `--image` in any session, Ctrl+V clipboard image paste and drag-and-drop paths per the CLI changelog; attached images render inline in capable terminals."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "web_search",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"A new Auto-Accept Web Search permission lets the agent run web searches without pausing for approval each time.\" at https://cursor.com/docs/cli/changelog | Built-in Web tool ('Generate search queries and perform web searches' in the Agent tools overview); in the CLI web searches prompt for approval unless autoAcceptWebSearch is set in cli-config.json or /config."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "web_fetch",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Controls which domains the agent can fetch when using the web fetch tool (e.g., to retrieve documentation or web pages). Without an allowlist entry, each fetch prompts for approval.\" at https://cursor.com/docs/cli/reference/permissions | Built-in web fetch tool governed by WebFetch(domain) permission tokens in cli-config.json / .cursor/cli.json; fetches prompt for approval unless the domain is allowlisted."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "ide_integration",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Use Cursor's AI agent in IntelliJ IDEA, PyCharm, WebStorm, and other JetBrains IDEs through the Agent Client Protocol (ACP).\" at https://cursor.com/docs/integrations/jetbrains | The CLI is the agent behind the Cursor editor itself (`/open` opens the repo in Cursor) and is officially integrated into JetBrains IDEs and ACP editors such as Zed via `agent acp`; the JetBrains integration requires a paid Cursor plan."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "git_pr_workflow",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Add \"Made with Cursor\" footer to Agent PRs (default: true)\" at https://cursor.com/docs/cli/reference/configuration | Agent-created commits and PRs are first-class (attribution.attributeCommitsToAgent / attributePRsToAgent settings, worktree example 'open a PR', built-in /split-to-prs and /autopilot skills); the GitHub Actions doc shows the agent creating branches, committing, pushing and commenting on PRs via git/gh, though no dedicated /commit or /pr command exists."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "windows_native",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Install Cursor CLI on Windows using PowerShell:\" at https://cursor.com/docs/cli/installation | Native Windows install via `irm 'https://cursor.com/install?win32=true' | iex`, a Windows config path ($env:USERPROFILE\\.cursor\\cli-config.json), and changelog entries for PowerShell execution policies and native Windows updates; WSL is also supported."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "open_source",
+      "from": "no",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was no): \"Cursor CLI lets you interact with AI agents directly from your terminal to write, review, and modify code.\" at https://cursor.com/docs/cli/overview | Distributed only as a binary installer from cursor.com/install; no source repository or open-source license is published in the docs."
+    },
+    {
+      "agent": "cursor-cli",
+      "capability": "free_tier",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Free gives you access to Cursor's core features with limited usage. You can use Agent, Chat, and Tab completions with Cursor models (Grok and Composer), along with standard X. The legacy Hobby plan works the same way for Cursor.\" at https://cursor.com/help/account-and-billing/pricing | Cursor is now sold through The X Subscription. Its standing Free plan ($0, 'Limited' usage) includes Agent, Chat and Tab with Cursor models (Grok, Composer); third-party models are not included. The legacy free Hobby plan works the same way for existing users. The docs do not name the CLI under Free; coverage is inferred from 'Agent' (paid usage pools are shared across Agent in the editor and the CLI). The JetBrains integration, listed among the CLI's ACP integrations, requires a paid plan."
+    },
+    {
+      "agent": "opencode",
+      "capability": "session_resume",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Press **Ctrl+X**, then **L** or run `/sessions` to return to an existing session; **Ctrl+O** opens recent sessions and projects together.\" at https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/tui.mdx | In the TUI, `/sessions` (Ctrl+X then L) and Ctrl+O reopen earlier sessions. `opencode run` and `opencode mini` accept `--continue` (last session) and `--session <id>`. `opencode session list/export/import` manage stored sessions, which live in the shared background server used by all local clients."
+    },
+    {
+      "agent": "opencode",
+      "capability": "cost_display",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Before the response, OpenCode sends `usage_update` from the [session usage](https://agentclientprotocol.com/rfds/session-usage) RFD. It sends it only if the prompt used tokens and OpenCode knows the model's context size. `cost` is the session's total cost in USD.\" at https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/acp.mdx | In ACP mode (for example Zed), each prompt sends the client the session's running total cost in USD. `opencode stats --cost` shows cost and token details across sessions. The providers page says ChatGPT plan-billed models 'show no cost', and the Claude Agent page lists the prices used for the cost shown. The docs do not say where in the TUI the cost figure appears."
+    },
+    {
+      "agent": "qwen-code",
+      "capability": "byok_providers",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"**Custom Provider**: manually connect a local server, proxy, or unsupported provider — supports OpenAI, Anthropic, Gemini, and other compatible endpoints.\" at https://raw.githubusercontent.com/QwenLM/qwen-code/main/docs/users/configuration/auth.md | The auth docs expose a Custom Provider option plus many third-party providers, each connected with your own API key."
+    },
+    {
+      "agent": "auggie",
+      "capability": "mcp_server",
+      "from": "no",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was no): \"Removed * Inline completions while typing. The `enableChatInputCompletions` setting is ignored. * Gist-based session sharing (`/share` and `auggie session share`). * The task list (`/task`). * MCP server mode (`auggie --mcp`).\" at https://docs.augmentcode.com/cli/whats-new.md | Auggie 1.x removed MCP server mode. The 1.x CLI reference lists no MCP-serve flag, only `auggie --acp` (Agent Client Protocol). The legacy 0.x line (npm v0-release) still documents `auggie --mcp`, which exposed only the codebase-retrieval tool. The Context Engine MCP quickstarts still tell users to run Auggie locally as an MCP server."
+    },
+    {
+      "agent": "factory-droid",
+      "capability": "web_fetch",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-23; was yes): \"Common tool matchers include `Execute`, `Read`, `Edit`, `Create`, `ApplyPatch`, `LS`, `Glob`, `Grep`, `Task`, `FetchUrl`, and `WebSearch`.\" at https://docs.factory.ai/harness/hooks.md | FetchUrl is a built-in tool, also listed in the subagent 'web' tool category alongside WebSearch."
+    },
+    {
+      "agent": "factory-droid",
+      "capability": "free_tier",
+      "from": "partial",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was partial): \"Free: bring your own inference. Sign in with ChatGPT, GitHub Copilot, or OpenRouter, or connect your own API keys/custom endpoint.\" at https://docs.factory.ai/pricing/individuals.md | Individual plans now include Free, which has no Factory-managed inference. You sign in with ChatGPT, GitHub Copilot or OpenRouter, or connect your own API keys or custom endpoint (BYOK, local models such as Ollama included). Free use therefore depends on a free third-party or local model. Factory Managed Inference (Standard Usage, then the Droid Core pool) is only on the paid Pro, Plus and Max plans."
+    },
+    {
+      "agent": "kiro-cli",
+      "capability": "headless",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Headless mode lets you run Kiro CLI as part of your CI/CD pipeline to automate code reviews, generate tests, or troubleshoot build failures — no interactive terminal required.\" at https://kiro.dev/docs/cli/headless.md | Requires a KIRO_API_KEY (paid tiers only); supports --no-interactive, piped stdin, --output-format stream-json and documented exit codes."
+    },
+    {
+      "agent": "kiro-cli",
+      "capability": "auto_memory",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-23; was yes): \"**Automatic memory updates** lets Kiro manage memories on its own. Its help text reads: \"Automatically create and refine memories, including after a session ends.\" It requires `read & write` access.\" at https://kiro.dev/docs/memory.md | Memory requires the V3 harness, the default for interactive CLI chat since 3.0.0. With /memories config set to `read & write` and Automatic memory updates selected, Kiro creates and refines memories, including after a session ends, and recalls them in later sessions. It is opt-in ('once enabled', per the CLI 3.0.0 changelog; the IDE setting defaults to Off), but the docs give no preview label and no plan restriction. Memories are stored locally per user account and shared with Kiro IDE."
+    },
+    {
+      "agent": "junie-cli",
+      "capability": "hooks",
+      "from": "partial",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was partial): \"Hooks let you run shell commands automatically at well-defined points in a Junie CLI session.\" at https://junie.jetbrains.com/docs/junie-cli-hooks.html | Events include SessionStart, UserPromptSubmit, PreToolUse, Stop and SessionEnd, but the page states the feature is currently in the Early Access Program."
+    },
+    {
+      "agent": "mistral-vibe",
+      "capability": "hooks",
+      "from": "yes",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-30; was yes): \"Run your own shell commands at points in a session, such as before or after tool calls, before or after each turn, or when a session starts or ends, to gate, audit, or rewrite agent behavior. Declare hooks in a separate hooks.toml file.\" at https://docs.mistral.ai/vibe/code/cli/configuration | The Hooks page (https://docs.mistral.ai/vibe/code/cli/hooks) lists seven types: pre_tool, post_tool, pre_agent, post_agent, notification, session_start, session_end. Hooks are declared in ./.vibe/hooks.toml (trusted folders only) or ~/.vibe/hooks.toml; plugins can also ship hooks. Subagents inherit the parent's hooks. Hooks stopped being experimental in 2.21.0; pre_agent, notification, session_start and session_end were added in 3.1.1."
+    },
+    {
+      "agent": "warp-agent-cli",
+      "capability": "free_tier",
+      "from": "partial",
+      "to": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-12-07 (quote not found on page since 2026-11-23; was partial): \"The Free plan does not include bundled usage for the Warp Agent; [purchase additional usage](https://docs.warp.dev/support-and-community/plans-and-billing/add-on-credits/), upgrade, or [bring your own inference](https://docs.warp.dev/agents/inference/bring-your-own-api-key/).\" at https://docs.warp.dev/support-and-community/plans-and-billing/plans-pricing-refunds.md | A standing Free plan exists, but Warp-provided inference on Free is pay-as-you-go. BYOK and custom OpenAI-compatible endpoints are available on Free, and local runs on Free incur no platform charge. The custom endpoint page shows a local Ollama model reached through a tunnel. The CLI pages cover BYOK (OpenAI, Anthropic, Google) and Grok subscriptions but do not mention custom endpoints."
+    }
+  ],
   "pending": [
     {
       "agent": "claude-code",
