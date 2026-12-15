@@ -1,158 +1,62 @@
 {
-  "run_at": "2026-12-07T21:00:03.858Z",
+  "run_at": "2026-12-15T04:01:53.480Z",
   "model": "none (mechanical quote re-check)",
   "changes": [],
   "pending": [
     {
       "agent": "claude-code",
-      "capability": "subagents",
-      "evidence_url": "https://code.claude.com/docs/en/sub-agents.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "amp",
-      "capability": "byok_providers",
-      "evidence_url": "https://ampcode.com/docs/pricing",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "crush",
-      "capability": "mcp_server",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "crush",
-      "capability": "hooks",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "crush",
-      "capability": "custom_commands",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "crush",
-      "capability": "skills",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "crush",
-      "capability": "project_instructions",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "crush",
-      "capability": "agents_md",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "crush",
-      "capability": "permission_modes",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "crush",
       "capability": "sandbox",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
+      "evidence_url": "https://code.claude.com/docs/en/sandboxing.md",
+      "since": "2026-12-15"
     },
     {
-      "agent": "crush",
+      "agent": "claude-code",
       "capability": "plan_mode",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
+      "evidence_url": "https://code.claude.com/docs/en/permission-modes.md",
+      "since": "2026-12-15"
     },
     {
-      "agent": "crush",
-      "capability": "full_auto",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
+      "agent": "claude-code",
+      "capability": "ide_integration",
+      "evidence_url": "https://code.claude.com/docs/en/ide-integrations.md",
+      "since": "2026-12-15"
     },
     {
-      "agent": "crush",
-      "capability": "parallel_agents",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "crush",
-      "capability": "local_models",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "crush",
-      "capability": "git_pr_workflow",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "crush",
-      "capability": "auto_memory",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "crush",
+      "agent": "codex-cli",
       "capability": "free_tier",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
-      "since": "2026-12-07"
+      "evidence_url": "https://learn.chatgpt.com/docs/pricing",
+      "since": "2026-12-15"
+    },
+    {
+      "agent": "qwen-code",
+      "capability": "web_fetch",
+      "evidence_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/docs/developers/tools/web-fetch.md",
+      "since": "2026-12-15"
+    },
+    {
+      "agent": "factory-droid",
+      "capability": "mcp_server",
+      "evidence_url": "https://docs.factory.ai/sdk/typescript.md",
+      "since": "2026-12-15"
+    },
+    {
+      "agent": "kiro-cli",
+      "capability": "parallel_agents",
+      "evidence_url": "https://kiro.dev/docs/custom-agents/subagents.md",
+      "since": "2026-12-15"
     },
     {
       "agent": "mistral-vibe",
-      "capability": "permission_modes",
-      "evidence_url": "https://docs.mistral.ai/vibe/code/safety-approvals-permissions.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "mistral-vibe",
-      "capability": "plan_mode",
-      "evidence_url": "https://docs.mistral.ai/vibe/code/cli/agents.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "mistral-vibe",
-      "capability": "full_auto",
-      "evidence_url": "https://docs.mistral.ai/vibe/code/cli/agents.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "mistral-vibe",
-      "capability": "thinking_control",
-      "evidence_url": "https://docs.mistral.ai/vibe/code/cli/commands-shortcuts.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "mistral-vibe",
-      "capability": "image_input",
-      "evidence_url": "https://docs.mistral.ai/vibe/code/cli/work-with-cli.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "warp-agent-cli",
-      "capability": "image_input",
-      "evidence_url": "https://docs.warp.dev/agents/cli/input-and-shell-commands.md",
-      "since": "2026-12-07"
-    },
-    {
-      "agent": "warp-agent-cli",
-      "capability": "web_search",
-      "evidence_url": "https://docs.warp.dev/agents/capabilities/web-search.md",
-      "since": "2026-12-07"
+      "capability": "model_selection",
+      "evidence_url": "https://docs.mistral.ai/vibe/code/cli/api-keys-profiles.md",
+      "since": "2026-12-15"
     }
   ],
   "stats": {
     "agents_checked": 22,
     "agents_failed": [],
     "cells_total": 704,
-    "cells_verified": 643,
-    "cells_unknown": 61
+    "cells_verified": 619,
+    "cells_unknown": 85
   }
 }
