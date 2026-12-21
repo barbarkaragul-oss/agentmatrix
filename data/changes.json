@@ -1,62 +1,26 @@
 {
-  "run_at": "2026-12-15T04:01:53.480Z",
+  "run_at": "2026-12-21T17:11:49.940Z",
   "model": "none (mechanical quote re-check)",
   "changes": [],
   "pending": [
     {
-      "agent": "claude-code",
-      "capability": "sandbox",
-      "evidence_url": "https://code.claude.com/docs/en/sandboxing.md",
-      "since": "2026-12-15"
+      "agent": "crush",
+      "capability": "subagents",
+      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/internal/agent/templates/agent_tool.md",
+      "since": "2026-12-21"
     },
     {
-      "agent": "claude-code",
-      "capability": "plan_mode",
-      "evidence_url": "https://code.claude.com/docs/en/permission-modes.md",
-      "since": "2026-12-15"
-    },
-    {
-      "agent": "claude-code",
-      "capability": "ide_integration",
-      "evidence_url": "https://code.claude.com/docs/en/ide-integrations.md",
-      "since": "2026-12-15"
-    },
-    {
-      "agent": "codex-cli",
-      "capability": "free_tier",
-      "evidence_url": "https://learn.chatgpt.com/docs/pricing",
-      "since": "2026-12-15"
-    },
-    {
-      "agent": "qwen-code",
-      "capability": "web_fetch",
-      "evidence_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/docs/developers/tools/web-fetch.md",
-      "since": "2026-12-15"
-    },
-    {
-      "agent": "factory-droid",
-      "capability": "mcp_server",
-      "evidence_url": "https://docs.factory.ai/sdk/typescript.md",
-      "since": "2026-12-15"
-    },
-    {
-      "agent": "kiro-cli",
-      "capability": "parallel_agents",
-      "evidence_url": "https://kiro.dev/docs/custom-agents/subagents.md",
-      "since": "2026-12-15"
-    },
-    {
-      "agent": "mistral-vibe",
-      "capability": "model_selection",
-      "evidence_url": "https://docs.mistral.ai/vibe/code/cli/api-keys-profiles.md",
-      "since": "2026-12-15"
+      "agent": "crush",
+      "capability": "background_tasks",
+      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/internal/agent/tools/bash.md.tpl",
+      "since": "2026-12-21"
     }
   ],
   "stats": {
     "agents_checked": 22,
     "agents_failed": [],
     "cells_total": 704,
-    "cells_verified": 619,
-    "cells_unknown": 85
+    "cells_verified": 611,
+    "cells_unknown": 93
   }
 }
