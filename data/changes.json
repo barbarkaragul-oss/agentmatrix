@@ -1,26 +1,13 @@
 {
-  "run_at": "2026-12-21T17:11:49.940Z",
+  "run_at": "2026-12-28T18:10:14.689Z",
   "model": "none (mechanical quote re-check)",
   "changes": [],
-  "pending": [
-    {
-      "agent": "crush",
-      "capability": "subagents",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/internal/agent/templates/agent_tool.md",
-      "since": "2026-12-21"
-    },
-    {
-      "agent": "crush",
-      "capability": "background_tasks",
-      "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/internal/agent/tools/bash.md.tpl",
-      "since": "2026-12-21"
-    }
-  ],
+  "pending": [],
   "stats": {
     "agents_checked": 22,
     "agents_failed": [],
     "cells_total": 704,
-    "cells_verified": 611,
-    "cells_unknown": 93
+    "cells_verified": 609,
+    "cells_unknown": 95
   }
 }
